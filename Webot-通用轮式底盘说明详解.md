@@ -2,9 +2,9 @@
 # 通用轮式底盘的结构设计
 [![Watch the video](http://www.easy-water.cn/robot/img/webot3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
-1. 底盘结构的尺寸： 长45cm：宽45cm：高55cm
+1. 底盘结构尺寸： 长45cm：宽45cm：高55cm
 
-   底盘设计分为三层：
+   **底盘设计分为三层：**
 
    第一层：前后安装两个万向轮，左右安装两个电机直驱的主动轮，中间安装电池。
 
