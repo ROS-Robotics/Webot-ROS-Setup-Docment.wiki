@@ -23,6 +23,8 @@
 
 
 
+2.控制系统组成
+[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
 
  
