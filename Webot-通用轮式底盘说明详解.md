@@ -1,6 +1,6 @@
 
 # 通用轮式底盘的结构设计
-[![Watch the video](http://www.easy-water.cn/robot/img/webot2.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
+[![Watch the video](http://www.easy-water.cn/robot/img/webot3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
 1. 底盘结构的尺寸： 长45cm：宽45cm：高55cm
 
