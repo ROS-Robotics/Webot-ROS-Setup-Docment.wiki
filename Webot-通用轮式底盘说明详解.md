@@ -21,6 +21,9 @@
 
    第三层：扩展平台可以用来放置电脑，摄像头等设备。
 
+[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_all.mp4)
+
+
 
 
 
