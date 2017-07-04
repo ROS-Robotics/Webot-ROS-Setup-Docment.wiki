@@ -28,8 +28,8 @@
 
 
 [![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
-[![Watch the video](http://www.easy-water.cn/robot/img/floor2.png)](http://www.easy-water.cn/robot/video/wx_anzhuang.mp4)
-[![Watch the video](http://www.easy-water.cn/robot/img/floor2.png)](http://www.easy-water.cn/robot/video/wx_anzhuang.mp4)
+[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_anzhuang.mp4)
+[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_anzhuang.mp4)
 
 
 
