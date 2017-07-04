@@ -12,7 +12,7 @@
 [![Watch the video](http://www.easy-water.cn/robot/img/wheel.png)](http://www.easy-water.cn/robot/video/VID_reducer.mp4)
 
 
-   第二层：可以安装控制主机，激光雷达等电子配件。中间和两侧共安装有3个红外测距传感器，同时第二层是可折翻设计方便安装电池等设备
+   第二层：可以放置控制主机，激光雷达以及3个测距传感器等电子模块，同时第二层还是可折翻设计方便安装底层的电池等设备。
 
 [![Watch the video](http://www.easy-water.cn/robot/img/floor2.png)](http://www.easy-water.cn/robot/video/wx_struct.mp4)
 
