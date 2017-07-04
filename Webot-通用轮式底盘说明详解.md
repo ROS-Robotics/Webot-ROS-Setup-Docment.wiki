@@ -12,11 +12,9 @@
 [![Watch the video](http://www.easy-water.cn/robot/img/wheel.png)](http://www.easy-water.cn/robot/video/VID_reducer.mp4)
 
 
-   第二层：可以放置控制主机，激光雷达以及3个测距传感器等电子模块，同时第二层还是可折翻设计方便安装底层的电池等设备。
+   第二层：放置主控器，激光雷达以及3个测距传感器等电子模块，同时第二层还是可折翻设计方便安装底层的电池等设备。
 
 [![Watch the video](http://www.easy-water.cn/robot/img/floor2.png)](http://www.easy-water.cn/robot/video/wx_anzhuang.mp4)
-
-
 
 
    第三层：扩展平台可以用来放置电脑，摄像头等设备。
