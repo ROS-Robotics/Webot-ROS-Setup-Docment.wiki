@@ -1,8 +1,9 @@
 
 # 通用轮式底盘的结构设计
+
 [![Watch the video](http://www.easy-water.cn/robot/img/webot3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
-1. 底盘结构尺寸： 长45cm：宽45cm：高55cm
+**1. 底盘结构尺寸： 长45cm：宽45cm：高55cm**
 
    **底盘设计分为三层：**
 
@@ -23,7 +24,7 @@
 
 
 
-2.控制系统组成
+**2.控制系统组成**
   
 底盘控制系统由IMU 惯导传感器和控制器以及两轮电机驱动器组成。
 
