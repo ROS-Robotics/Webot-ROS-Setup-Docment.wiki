@@ -1,1 +1,1 @@
-[![Watch the video](http://www.easy-water.cn/pic/bridge4.png)](http://www.easy_water.cn/video/e-water.mp4)
+[![Watch the video](http://www.easy-water.cn/img/bridge4.png)](http://www.easy-water.cn/video/e-water.mp4)
