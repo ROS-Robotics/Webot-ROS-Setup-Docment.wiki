@@ -38,6 +38,13 @@
   
 底盘控制系统由IMU 惯导传感器和控制器以及两轮电机驱动器组成。
 
+电机高低速测试
+
+[![Watch the video](http://www.easy-water.cn/robot/img/motor.png)](http://www.easy-water.cn/robot/video/motor.mp4)
+
+
+
+遥控器测试
 
 [![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
