@@ -28,7 +28,12 @@
 
 
 [![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
-[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_axis.mp4)
+
+使用手机APP 控制底盘运动
+
+[![Watch the video](http://www.easy-water.cn/robot/img/cell.png)](http://www.easy-water.cn/robot/video/cell.mp4)
+
+
 [![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_pcl.mp4)
 
 
