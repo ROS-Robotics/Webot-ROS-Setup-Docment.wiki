@@ -1,3 +1,3 @@
 
 
-![](http://www.easy-water.cn/img/robot.png)
+![](http://www.easy-water.cn/img/robot3.png)
