@@ -40,21 +40,20 @@ Robot Drive-Kit 套件组成说明：https://github.com/ROS-Robotics/ros_drv_bri
 
 电机高低速测试
 
-[![Watch the video](http://www.easy-water.cn/robot/img/motor.png)](http://www.easy-water.cn/robot/video/motor.mp4)
+[![Watch the video]](http://www.easy-water.cn/robot/video/motor.mp4)
 
 
 
 遥控器测试
 
-[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_control.mp4)
+[![Watch the video]](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
 使用手机APP 控制底盘运动
 
-[![Watch the video](http://www.easy-water.cn/robot/img/cell.png)](http://www.easy-water.cn/robot/video/cell.mp4)
+[![Watch the video]](http://www.easy-water.cn/robot/video/cell.mp4)
 
 产生3个点的障碍点云演示效果
-![](http://www.easy-water.cn/robot/img/floor3.png)
-[![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_pcl.mp4)
+[![Watch the video]](http://www.easy-water.cn/robot/video/wx_pcl.mp4)
 
 
 
