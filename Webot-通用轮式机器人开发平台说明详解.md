@@ -1,8 +1,6 @@
 
 # 通用轮式底盘的结构设计
-![](http://www.easy-water.cn/robot/img/robot.jpg)
-
-![](http://www.easy-water.cn/img/bridge1_v3.png)
+![](http://www.easy-water.cn/img/robot.jpg)
 
 [![Watch the video](http://www.easy-water.cn/robot/img/robot.jpg)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
