@@ -1,5 +1,6 @@
 
 # 通用轮式底盘的结构设计
+![](http://www.easy-water.cn/robot/img/robot.jpg)
 
 [![Watch the video](http://www.easy-water.cn/robot/img/robot.jpg)](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
@@ -53,7 +54,8 @@ Robot Drive-Kit 套件组成说明：https://github.com/ROS-Robotics/ros_drv_bri
 
 [![Watch the video](http://www.easy-water.cn/robot/img/cell.png)](http://www.easy-water.cn/robot/video/cell.mp4)
 
-
+产生点云的演示效果
+![](http://www.easy-water.cn/robot/img/floor3.png)
 [![Watch the video](http://www.easy-water.cn/robot/img/floor3.png)](http://www.easy-water.cn/robot/video/wx_pcl.mp4)
 
 
