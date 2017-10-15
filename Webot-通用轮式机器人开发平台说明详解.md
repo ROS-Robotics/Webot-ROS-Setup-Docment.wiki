@@ -37,6 +37,7 @@
 **2.控制系统组成**
   
 底盘控制系统由IMU 惯导传感器和控制器以及两轮电机驱动器组成。
+Robot Drive-Kit 套件组成说明：https://github.com/ROS-Robotics/ros_drv_bridge/wiki/ROS_DRV_BRIDGE_README 
 
 电机高低速测试
 
