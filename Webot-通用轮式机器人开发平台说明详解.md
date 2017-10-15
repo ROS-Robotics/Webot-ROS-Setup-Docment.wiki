@@ -1,8 +1,8 @@
 
 # 通用轮式底盘的结构设计
-![](http://www.easy-water.cn/img/motor.png)
+![](http://www.easy-water.cn/robot/img/robot.jpg)
 
-[![Watch the video](http://www.easy-water.cn/robot/img/robot.jpg)](http://www.easy-water.cn/robot/video/wx_control.mp4)
+[![Watch the video]](http://www.easy-water.cn/robot/video/wx_control.mp4)
 
 **1. 底盘尺寸： 长45cm：宽45cm：高60cm。 材料：全金属不锈钢件加工而成**
 
